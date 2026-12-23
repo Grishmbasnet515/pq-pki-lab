@@ -1,0 +1,13 @@
+# Private keys and certificates that contain them
+*.pfx
+*.p12
+*.key
+*.pem
+
+# Virtual machines and installers
+*.iso
+*.vmdk
+*.vmem
+*.vmsn
+*.vhdx
+*.ova
